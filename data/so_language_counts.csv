@@ -1,0 +1,83 @@
+language,so_tag,so_question_count
+Assembly,assembly,45074
+Blade,laravel-blade,7459
+C,c,408016
+C#,c#,1621669
+C++,c++,814042
+CSS,css,805603
+Clojure,clojure,17770
+Crystal,crystal,
+Dart,dart,94609
+Dockerfile,dockerfile,
+Elixir,elixir,9639
+Emacs Lisp,elisp,3789
+Erlang,erlang,9696
+Fortran,fortran,13196
+Go,go,74447
+HCL,terraform,20188
+HTML,html,1185012
+Java,java,1914178
+JavaScript,javascript,2521463
+Julia,julia,12844
+Jupyter Notebook,jupyter-notebook,24985
+Kotlin,kotlin,97581
+Lua,lua,22933
+MATLAB,matlab,94491
+MDX,mdx,3951
+Makefile,makefile,25646
+Nim,nim,
+Nix,nix,914
+OCaml,ocaml,7664
+Objective-C,objective-c,291666
+PHP,php,1460571
+PowerShell,powershell,119070
+Python,python,2204404
+R,r,510373
+Ruby,ruby,229123
+Rust,rust,43989
+SCSS,sass,27646
+Scala,scala,112782
+Shell,bash,156532
+Solidity,solidity,6561
+Svelte,svelte,6285
+Swift,swift,336087
+TeX,latex,11520
+TypeScript,typescript,234086
+V,vlang,60
+Verilog,verilog,6417
+Vim Script,vim,28217
+Vue,vue.js,107900
+Zig,zig,460
+ASL,,
+Awk,,
+Batchfile,,
+Bicep,,
+Bikeshed,,
+Cairo,,
+FreeMarker,,
+GDScript,,
+GLSL,,
+Go Template,,
+Haxe,,
+Idris,,
+Inno Setup,,
+JSON,,
+Jinja,,
+LLVM,,
+Lean,,
+Markdown,,
+Matlab,,
+Mustache,,
+Objective-C++,,
+OpenEdge ABL,,
+Pascal,,
+Processing,,
+Roff,,
+Scheme,,
+Slang,,
+Starlark,,
+SuperCollider,,
+SystemVerilog,,
+TSQL,,
+Vim script,,
+XSLT,,

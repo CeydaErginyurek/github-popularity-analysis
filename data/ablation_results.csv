@@ -1,0 +1,5 @@
+model,features,test ROC-AUC,accuracy,F1
+All features (tuned model),24,0.873,0.818,0.754
+Without contributors,23,0.844,0.77,0.699
+Top 12 MI features,12,0.883,0.812,0.742
+Without any activity feature,20,0.84,0.775,0.704
